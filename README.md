@@ -21,6 +21,7 @@ My personal solutions and progress for the DSA Partner Challenge. Focus: Masteri
 | [0283-move-zeroes](https://github.com/MyGaurav/DSAChallenge/tree/master/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/MyGaurav/DSAChallenge/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/MyGaurav/DSAChallenge/tree/master/0485-max-consecutive-ones) |
+| [0498-diagonal-traverse](https://github.com/MyGaurav/DSAChallenge/tree/master/0498-diagonal-traverse) |
 | [0611-valid-triangle-number](https://github.com/MyGaurav/DSAChallenge/tree/master/0611-valid-triangle-number) |
 | [0912-sort-an-array](https://github.com/MyGaurav/DSAChallenge/tree/master/0912-sort-an-array) |
 | [1470-shuffle-the-array](https://github.com/MyGaurav/DSAChallenge/tree/master/1470-shuffle-the-array) |
@@ -137,6 +138,7 @@ My personal solutions and progress for the DSA Partner Challenge. Focus: Masteri
 | [0043-multiply-strings](https://github.com/MyGaurav/DSAChallenge/tree/master/0043-multiply-strings) |
 | [0054-spiral-matrix](https://github.com/MyGaurav/DSAChallenge/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/MyGaurav/DSAChallenge/tree/master/0059-spiral-matrix-ii) |
+| [0498-diagonal-traverse](https://github.com/MyGaurav/DSAChallenge/tree/master/0498-diagonal-traverse) |
 ## Two Pointers
 |  |
 | ------- |
@@ -168,4 +170,5 @@ My personal solutions and progress for the DSA Partner Challenge. Focus: Masteri
 | ------- |
 | [0054-spiral-matrix](https://github.com/MyGaurav/DSAChallenge/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/MyGaurav/DSAChallenge/tree/master/0059-spiral-matrix-ii) |
+| [0498-diagonal-traverse](https://github.com/MyGaurav/DSAChallenge/tree/master/0498-diagonal-traverse) |
 <!---LeetCode Topics End-->
