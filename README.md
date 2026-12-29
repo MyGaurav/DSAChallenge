@@ -9,6 +9,7 @@ My personal solutions and progress for the DSA Partner Challenge. Focus: Masteri
 | [0001-two-sum](https://github.com/MyGaurav/DSAChallenge/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/MyGaurav/DSAChallenge/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/MyGaurav/DSAChallenge/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0054-spiral-matrix](https://github.com/MyGaurav/DSAChallenge/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/MyGaurav/DSAChallenge/tree/master/0066-plus-one) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/MyGaurav/DSAChallenge/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/MyGaurav/DSAChallenge/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -133,6 +134,7 @@ My personal solutions and progress for the DSA Partner Challenge. Focus: Masteri
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/MyGaurav/DSAChallenge/tree/master/0043-multiply-strings) |
+| [0054-spiral-matrix](https://github.com/MyGaurav/DSAChallenge/tree/master/0054-spiral-matrix) |
 ## Two Pointers
 |  |
 | ------- |
@@ -159,4 +161,8 @@ My personal solutions and progress for the DSA Partner Challenge. Focus: Masteri
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/MyGaurav/DSAChallenge/tree/master/0014-longest-common-prefix) |
+## Matrix
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/MyGaurav/DSAChallenge/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
