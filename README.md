@@ -9,6 +9,7 @@ My personal solutions and progress for the DSA Partner Challenge. Focus: Masteri
 | [0001-two-sum](https://github.com/MyGaurav/DSAChallenge/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/MyGaurav/DSAChallenge/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/MyGaurav/DSAChallenge/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0048-rotate-image](https://github.com/MyGaurav/DSAChallenge/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/MyGaurav/DSAChallenge/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/MyGaurav/DSAChallenge/tree/master/0059-spiral-matrix-ii) |
 | [0066-plus-one](https://github.com/MyGaurav/DSAChallenge/tree/master/0066-plus-one) |
@@ -41,6 +42,7 @@ My personal solutions and progress for the DSA Partner Challenge. Focus: Masteri
 | [0009-palindrome-number](https://github.com/MyGaurav/DSAChallenge/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/MyGaurav/DSAChallenge/tree/master/0013-roman-to-integer) |
 | [0043-multiply-strings](https://github.com/MyGaurav/DSAChallenge/tree/master/0043-multiply-strings) |
+| [0048-rotate-image](https://github.com/MyGaurav/DSAChallenge/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/MyGaurav/DSAChallenge/tree/master/0066-plus-one) |
 | [0168-excel-sheet-column-title](https://github.com/MyGaurav/DSAChallenge/tree/master/0168-excel-sheet-column-title) |
 | [0172-factorial-trailing-zeroes](https://github.com/MyGaurav/DSAChallenge/tree/master/0172-factorial-trailing-zeroes) |
@@ -170,6 +172,7 @@ My personal solutions and progress for the DSA Partner Challenge. Focus: Masteri
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/MyGaurav/DSAChallenge/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/MyGaurav/DSAChallenge/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/MyGaurav/DSAChallenge/tree/master/0059-spiral-matrix-ii) |
 | [0498-diagonal-traverse](https://github.com/MyGaurav/DSAChallenge/tree/master/0498-diagonal-traverse) |
