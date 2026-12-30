@@ -15,6 +15,7 @@ My personal solutions and progress for the DSA Partner Challenge. Focus: Masteri
 | [0066-plus-one](https://github.com/MyGaurav/DSAChallenge/tree/master/0066-plus-one) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/MyGaurav/DSAChallenge/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/MyGaurav/DSAChallenge/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0128-longest-consecutive-sequence](https://github.com/MyGaurav/DSAChallenge/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/MyGaurav/DSAChallenge/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/MyGaurav/DSAChallenge/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/MyGaurav/DSAChallenge/tree/master/0204-count-primes) |
@@ -36,6 +37,7 @@ My personal solutions and progress for the DSA Partner Challenge. Focus: Masteri
 | ------- |
 | [0001-two-sum](https://github.com/MyGaurav/DSAChallenge/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/MyGaurav/DSAChallenge/tree/master/0013-roman-to-integer) |
+| [0128-longest-consecutive-sequence](https://github.com/MyGaurav/DSAChallenge/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/MyGaurav/DSAChallenge/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/MyGaurav/DSAChallenge/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/MyGaurav/DSAChallenge/tree/master/0219-contains-duplicate-ii) |
@@ -205,4 +207,8 @@ My personal solutions and progress for the DSA Partner Challenge. Focus: Masteri
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/MyGaurav/DSAChallenge/tree/master/0219-contains-duplicate-ii) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/MyGaurav/DSAChallenge/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
