@@ -21,6 +21,7 @@ class Solution {
             }
 
             longestStreak = Math.max(longestStreak, length);
+              if (longestStreak > numSet.size() / 2) break;
         }
     }
     return longestStreak;
