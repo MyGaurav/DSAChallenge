@@ -24,6 +24,7 @@ My personal solutions and progress for the DSA Partner Challenge. Focus: Masteri
 | [0485-max-consecutive-ones](https://github.com/MyGaurav/DSAChallenge/tree/master/0485-max-consecutive-ones) |
 | [0498-diagonal-traverse](https://github.com/MyGaurav/DSAChallenge/tree/master/0498-diagonal-traverse) |
 | [0611-valid-triangle-number](https://github.com/MyGaurav/DSAChallenge/tree/master/0611-valid-triangle-number) |
+| [0706-design-hashmap](https://github.com/MyGaurav/DSAChallenge/tree/master/0706-design-hashmap) |
 | [0867-transpose-matrix](https://github.com/MyGaurav/DSAChallenge/tree/master/0867-transpose-matrix) |
 | [0912-sort-an-array](https://github.com/MyGaurav/DSAChallenge/tree/master/0912-sort-an-array) |
 | [1470-shuffle-the-array](https://github.com/MyGaurav/DSAChallenge/tree/master/1470-shuffle-the-array) |
@@ -35,6 +36,7 @@ My personal solutions and progress for the DSA Partner Challenge. Focus: Masteri
 | [0169-majority-element](https://github.com/MyGaurav/DSAChallenge/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/MyGaurav/DSAChallenge/tree/master/0229-majority-element-ii) |
 | [0264-ugly-number-ii](https://github.com/MyGaurav/DSAChallenge/tree/master/0264-ugly-number-ii) |
+| [0706-design-hashmap](https://github.com/MyGaurav/DSAChallenge/tree/master/0706-design-hashmap) |
 ## Math
 |  |
 | ------- |
@@ -177,4 +179,16 @@ My personal solutions and progress for the DSA Partner Challenge. Focus: Masteri
 | [0059-spiral-matrix-ii](https://github.com/MyGaurav/DSAChallenge/tree/master/0059-spiral-matrix-ii) |
 | [0498-diagonal-traverse](https://github.com/MyGaurav/DSAChallenge/tree/master/0498-diagonal-traverse) |
 | [0867-transpose-matrix](https://github.com/MyGaurav/DSAChallenge/tree/master/0867-transpose-matrix) |
+## Linked List
+|  |
+| ------- |
+| [0706-design-hashmap](https://github.com/MyGaurav/DSAChallenge/tree/master/0706-design-hashmap) |
+## Design
+|  |
+| ------- |
+| [0706-design-hashmap](https://github.com/MyGaurav/DSAChallenge/tree/master/0706-design-hashmap) |
+## Hash Function
+|  |
+| ------- |
+| [0706-design-hashmap](https://github.com/MyGaurav/DSAChallenge/tree/master/0706-design-hashmap) |
 <!---LeetCode Topics End-->
