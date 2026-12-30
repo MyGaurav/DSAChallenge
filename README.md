@@ -19,6 +19,7 @@ My personal solutions and progress for the DSA Partner Challenge. Focus: Masteri
 | [0189-rotate-array](https://github.com/MyGaurav/DSAChallenge/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/MyGaurav/DSAChallenge/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/MyGaurav/DSAChallenge/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/MyGaurav/DSAChallenge/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/MyGaurav/DSAChallenge/tree/master/0229-majority-element-ii) |
 | [0283-move-zeroes](https://github.com/MyGaurav/DSAChallenge/tree/master/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/MyGaurav/DSAChallenge/tree/master/0414-third-maximum-number) |
@@ -36,6 +37,7 @@ My personal solutions and progress for the DSA Partner Challenge. Focus: Masteri
 | [0013-roman-to-integer](https://github.com/MyGaurav/DSAChallenge/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/MyGaurav/DSAChallenge/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/MyGaurav/DSAChallenge/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/MyGaurav/DSAChallenge/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/MyGaurav/DSAChallenge/tree/master/0229-majority-element-ii) |
 | [0264-ugly-number-ii](https://github.com/MyGaurav/DSAChallenge/tree/master/0264-ugly-number-ii) |
 | [0706-design-hashmap](https://github.com/MyGaurav/DSAChallenge/tree/master/0706-design-hashmap) |
@@ -194,4 +196,8 @@ My personal solutions and progress for the DSA Partner Challenge. Focus: Masteri
 |  |
 | ------- |
 | [0706-design-hashmap](https://github.com/MyGaurav/DSAChallenge/tree/master/0706-design-hashmap) |
+## Sliding Window
+|  |
+| ------- |
+| [0219-contains-duplicate-ii](https://github.com/MyGaurav/DSAChallenge/tree/master/0219-contains-duplicate-ii) |
 <!---LeetCode Topics End-->
