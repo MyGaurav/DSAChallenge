@@ -1,5 +1,5 @@
 class MyHashMap {
-    private static final int SIZE = 10;
+    private static final int SIZE = 1000;
     private ListNode[] buckets;
 
     private static class ListNode {
