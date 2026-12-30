@@ -42,6 +42,7 @@ My personal solutions and progress for the DSA Partner Challenge. Focus: Masteri
 | [0217-contains-duplicate](https://github.com/MyGaurav/DSAChallenge/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/MyGaurav/DSAChallenge/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/MyGaurav/DSAChallenge/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/MyGaurav/DSAChallenge/tree/master/0242-valid-anagram) |
 | [0264-ugly-number-ii](https://github.com/MyGaurav/DSAChallenge/tree/master/0264-ugly-number-ii) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/MyGaurav/DSAChallenge/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0706-design-hashmap](https://github.com/MyGaurav/DSAChallenge/tree/master/0706-design-hashmap) |
@@ -71,6 +72,7 @@ My personal solutions and progress for the DSA Partner Challenge. Focus: Masteri
 | [0058-length-of-last-word](https://github.com/MyGaurav/DSAChallenge/tree/master/0058-length-of-last-word) |
 | [0151-reverse-words-in-a-string](https://github.com/MyGaurav/DSAChallenge/tree/master/0151-reverse-words-in-a-string) |
 | [0168-excel-sheet-column-title](https://github.com/MyGaurav/DSAChallenge/tree/master/0168-excel-sheet-column-title) |
+| [0242-valid-anagram](https://github.com/MyGaurav/DSAChallenge/tree/master/0242-valid-anagram) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/MyGaurav/DSAChallenge/tree/master/1071-greatest-common-divisor-of-strings) |
 ## Euclidean Algorithm
 |  |
@@ -125,6 +127,7 @@ My personal solutions and progress for the DSA Partner Challenge. Focus: Masteri
 | [0169-majority-element](https://github.com/MyGaurav/DSAChallenge/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/MyGaurav/DSAChallenge/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/MyGaurav/DSAChallenge/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/MyGaurav/DSAChallenge/tree/master/0242-valid-anagram) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/MyGaurav/DSAChallenge/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/MyGaurav/DSAChallenge/tree/master/0414-third-maximum-number) |
 | [0611-valid-triangle-number](https://github.com/MyGaurav/DSAChallenge/tree/master/0611-valid-triangle-number) |
