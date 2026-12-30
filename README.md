@@ -22,6 +22,7 @@ My personal solutions and progress for the DSA Partner Challenge. Focus: Masteri
 | [0219-contains-duplicate-ii](https://github.com/MyGaurav/DSAChallenge/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/MyGaurav/DSAChallenge/tree/master/0229-majority-element-ii) |
 | [0283-move-zeroes](https://github.com/MyGaurav/DSAChallenge/tree/master/0283-move-zeroes) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/MyGaurav/DSAChallenge/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/MyGaurav/DSAChallenge/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/MyGaurav/DSAChallenge/tree/master/0485-max-consecutive-ones) |
 | [0498-diagonal-traverse](https://github.com/MyGaurav/DSAChallenge/tree/master/0498-diagonal-traverse) |
@@ -40,6 +41,7 @@ My personal solutions and progress for the DSA Partner Challenge. Focus: Masteri
 | [0219-contains-duplicate-ii](https://github.com/MyGaurav/DSAChallenge/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/MyGaurav/DSAChallenge/tree/master/0229-majority-element-ii) |
 | [0264-ugly-number-ii](https://github.com/MyGaurav/DSAChallenge/tree/master/0264-ugly-number-ii) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/MyGaurav/DSAChallenge/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0706-design-hashmap](https://github.com/MyGaurav/DSAChallenge/tree/master/0706-design-hashmap) |
 ## Math
 |  |
@@ -121,6 +123,7 @@ My personal solutions and progress for the DSA Partner Challenge. Focus: Masteri
 | [0169-majority-element](https://github.com/MyGaurav/DSAChallenge/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/MyGaurav/DSAChallenge/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/MyGaurav/DSAChallenge/tree/master/0229-majority-element-ii) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/MyGaurav/DSAChallenge/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/MyGaurav/DSAChallenge/tree/master/0414-third-maximum-number) |
 | [0611-valid-triangle-number](https://github.com/MyGaurav/DSAChallenge/tree/master/0611-valid-triangle-number) |
 | [0912-sort-an-array](https://github.com/MyGaurav/DSAChallenge/tree/master/0912-sort-an-array) |
@@ -158,10 +161,12 @@ My personal solutions and progress for the DSA Partner Challenge. Focus: Masteri
 | [0151-reverse-words-in-a-string](https://github.com/MyGaurav/DSAChallenge/tree/master/0151-reverse-words-in-a-string) |
 | [0189-rotate-array](https://github.com/MyGaurav/DSAChallenge/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/MyGaurav/DSAChallenge/tree/master/0283-move-zeroes) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/MyGaurav/DSAChallenge/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0611-valid-triangle-number](https://github.com/MyGaurav/DSAChallenge/tree/master/0611-valid-triangle-number) |
 ## Binary Search
 |  |
 | ------- |
+| [0350-intersection-of-two-arrays-ii](https://github.com/MyGaurav/DSAChallenge/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0611-valid-triangle-number](https://github.com/MyGaurav/DSAChallenge/tree/master/0611-valid-triangle-number) |
 ## Greedy
 |  |
