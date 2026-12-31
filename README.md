@@ -32,6 +32,7 @@ My personal solutions and progress for the DSA Partner Challenge. Focus: Masteri
 | [0867-transpose-matrix](https://github.com/MyGaurav/DSAChallenge/tree/master/0867-transpose-matrix) |
 | [0912-sort-an-array](https://github.com/MyGaurav/DSAChallenge/tree/master/0912-sort-an-array) |
 | [1470-shuffle-the-array](https://github.com/MyGaurav/DSAChallenge/tree/master/1470-shuffle-the-array) |
+| [1512-number-of-good-pairs](https://github.com/MyGaurav/DSAChallenge/tree/master/1512-number-of-good-pairs) |
 ## Hash Table
 |  |
 | ------- |
@@ -48,6 +49,7 @@ My personal solutions and progress for the DSA Partner Challenge. Focus: Masteri
 | [0383-ransom-note](https://github.com/MyGaurav/DSAChallenge/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/MyGaurav/DSAChallenge/tree/master/0387-first-unique-character-in-a-string) |
 | [0706-design-hashmap](https://github.com/MyGaurav/DSAChallenge/tree/master/0706-design-hashmap) |
+| [1512-number-of-good-pairs](https://github.com/MyGaurav/DSAChallenge/tree/master/1512-number-of-good-pairs) |
 ## Math
 |  |
 | ------- |
@@ -64,6 +66,7 @@ My personal solutions and progress for the DSA Partner Challenge. Focus: Masteri
 | [0263-ugly-number](https://github.com/MyGaurav/DSAChallenge/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/MyGaurav/DSAChallenge/tree/master/0264-ugly-number-ii) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/MyGaurav/DSAChallenge/tree/master/1071-greatest-common-divisor-of-strings) |
+| [1512-number-of-good-pairs](https://github.com/MyGaurav/DSAChallenge/tree/master/1512-number-of-good-pairs) |
 | [1922-count-good-numbers](https://github.com/MyGaurav/DSAChallenge/tree/master/1922-count-good-numbers) |
 ## String
 |  |
@@ -156,6 +159,7 @@ My personal solutions and progress for the DSA Partner Challenge. Focus: Masteri
 | [0383-ransom-note](https://github.com/MyGaurav/DSAChallenge/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/MyGaurav/DSAChallenge/tree/master/0387-first-unique-character-in-a-string) |
 | [0912-sort-an-array](https://github.com/MyGaurav/DSAChallenge/tree/master/0912-sort-an-array) |
+| [1512-number-of-good-pairs](https://github.com/MyGaurav/DSAChallenge/tree/master/1512-number-of-good-pairs) |
 ## Simulation
 |  |
 | ------- |
