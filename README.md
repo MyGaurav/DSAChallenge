@@ -45,6 +45,7 @@ My personal solutions and progress for the DSA Partner Challenge. Focus: Masteri
 | [0242-valid-anagram](https://github.com/MyGaurav/DSAChallenge/tree/master/0242-valid-anagram) |
 | [0264-ugly-number-ii](https://github.com/MyGaurav/DSAChallenge/tree/master/0264-ugly-number-ii) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/MyGaurav/DSAChallenge/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0383-ransom-note](https://github.com/MyGaurav/DSAChallenge/tree/master/0383-ransom-note) |
 | [0706-design-hashmap](https://github.com/MyGaurav/DSAChallenge/tree/master/0706-design-hashmap) |
 ## Math
 |  |
@@ -73,6 +74,7 @@ My personal solutions and progress for the DSA Partner Challenge. Focus: Masteri
 | [0151-reverse-words-in-a-string](https://github.com/MyGaurav/DSAChallenge/tree/master/0151-reverse-words-in-a-string) |
 | [0168-excel-sheet-column-title](https://github.com/MyGaurav/DSAChallenge/tree/master/0168-excel-sheet-column-title) |
 | [0242-valid-anagram](https://github.com/MyGaurav/DSAChallenge/tree/master/0242-valid-anagram) |
+| [0383-ransom-note](https://github.com/MyGaurav/DSAChallenge/tree/master/0383-ransom-note) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/MyGaurav/DSAChallenge/tree/master/1071-greatest-common-divisor-of-strings) |
 ## Euclidean Algorithm
 |  |
@@ -149,6 +151,7 @@ My personal solutions and progress for the DSA Partner Challenge. Focus: Masteri
 | ------- |
 | [0169-majority-element](https://github.com/MyGaurav/DSAChallenge/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/MyGaurav/DSAChallenge/tree/master/0229-majority-element-ii) |
+| [0383-ransom-note](https://github.com/MyGaurav/DSAChallenge/tree/master/0383-ransom-note) |
 | [0912-sort-an-array](https://github.com/MyGaurav/DSAChallenge/tree/master/0912-sort-an-array) |
 ## Simulation
 |  |
